@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Workflow Automation Assistant",
+  "version": "1.0",
+  "description": "Records and replays browser workflows to enhance productivity.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
